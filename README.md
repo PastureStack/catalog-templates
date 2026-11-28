@@ -41,12 +41,18 @@ Officially unfixed Low/Medium findings remain tracked, not resolved; narrowly
 scoped VEX decisions require product-specific evidence and retain the raw scan.
 A clean gate is not a claim that every dependency has zero reported CVEs.
 
-Network Services revision 16 uses Network Plugin Manager `v0.8.25`, Metadata
-`v0.10.8` and Internal DNS `v0.17.16`. The recorded OCI manifest digests identify
+Network Services revision 17 uses Network Plugin Manager `v0.8.26`, Metadata
+`v0.10.9` and Internal DNS `v0.17.17`. The recorded OCI manifest digests identify
 verified image content; they do not imply that GitHub has locked a release.
 Runtime SBOMs, raw and interpreted findings, producer commits and publication
 receipts are recorded per image in `catalog-images.json`. Remaining findings
 are tracked separately from publication and environment acceptance.
+
+The current release goal is recorded in [catalog-release.json](catalog-release.json).
+`python scripts/check-release-targets.py` rejects a stale but internally
+consistent index, missing publication evidence and actionable findings in the
+updated images. Retained numeric revisions remain selectable; this check does
+not replace native Stack upgrade, rollback, finish or module functional tests.
 
 Catalog validation covers template structure, retained versions, Traditional
 Chinese labels, exact image references and Catalog Service API lookups. CI uses

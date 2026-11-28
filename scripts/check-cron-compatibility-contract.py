@@ -23,18 +23,25 @@ def main():
 
     config = (TEMPLATE / "config.yml").read_text(encoding="utf-8")
     assert "io.pasturestack.catalog.compatibility-only: 'true'" in config
-    assert re.search(r"(?m)^version: v0\.6\.2$", config)
-    compose = (TEMPLATE / "4/docker-compose.yml.tpl").read_text(encoding="utf-8")
-    platform = (TEMPLATE / "4/rancher-compose.yml").read_text(encoding="utf-8")
+    revisions = sorted(int(path.name) for path in TEMPLATE.iterdir()
+                       if path.is_dir() and path.name.isdigit())
+    target = max(revisions)
+    assert target >= 4
+    platform = (TEMPLATE / str(target) / "rancher-compose.yml").read_text(encoding="utf-8")
+    match = re.search(r"(?m)^  version: (v\d+\.\d+\.\d+)$", platform)
+    assert match is not None
+    version = match.group(1)
+    assert re.search(r"(?m)^version: " + re.escape(version) + r"$", config)
+    compose = (TEMPLATE / str(target) / "docker-compose.yml.tpl").read_text(encoding="utf-8")
     assert re.findall(r"(?m)^  ([a-z][a-z-]+):$", compose) == ["container-crontab"]
     assert re.findall(r"(?m)^([a-z][a-z-]+):$", platform) == ["container-crontab"]
-    assert "image: ghcr.io/pasturestack/container-cron:v0.6.2" in compose
+    assert "image: ghcr.io/pasturestack/container-cron:" + version in compose
     assert "    restart: always\n" in compose
     assert "      - /var/run/docker.sock:/var/run/docker.sock\n" in compose
     assert "      io.rancher.scheduler.global: 'true'\n" in compose
     assert "io.rancher.container.hostname_override: container_name" in compose
     assert "    start_first: false\n" in platform
-    assert "  upgrade_from: '>=v0.5.0 <v0.6.2'\n" in platform
+    assert "  upgrade_from: '>=v0.5.0 <" + version + "'\n" in platform
     assert re.findall(r"(?m)^    - variable: (\w+)$", platform) == ["metrics", "debug"]
     assert platform.count("      type: enum\n") == 2
     assert platform.count("      default: false\n") == 2
@@ -53,12 +60,12 @@ def main():
     assert legacy[0]["defaultForNewInstall"] is False
     assert legacy[0]["vulnerabilityScan"] == {"status": "unassessed-legacy"}
     published = next(item for item in inventory["images"]
-                     if item["reference"] == "ghcr.io/pasturestack/container-cron:v0.6.2")
+                     if item["reference"] == "ghcr.io/pasturestack/container-cron:" + version)
     assert published["publicationStatus"] == "published"
     assert published["publicationVerification"]["anonymousReadback"] is True
     assert published["vulnerabilityScan"]["critical"] == 0
     assert published["vulnerabilityScan"]["high"] == 0
-    print("CRON_COMPATIBILITY_CONTRACT_OK history=3 target=4 service=container-crontab stop_first=true")
+    print(f"CRON_COMPATIBILITY_CONTRACT_OK history=3 target={target} version={version} service=container-crontab stop_first=true")
 
 
 if __name__ == "__main__":

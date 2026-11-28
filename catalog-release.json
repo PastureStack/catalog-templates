@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 1,
+  "templates": [
+    {
+      "template": "amazon-ebs-storage",
+      "revision": 4,
+      "images": [
+        "ghcr.io/pasturestack/ebs-storage-driver:v0.11.2"
+      ],
+      "updatedImages": [
+        "ghcr.io/pasturestack/ebs-storage-driver:v0.11.2"
+      ]
+    },
+    {
+      "template": "amazon-efs-storage",
+      "revision": 4,
+      "images": [
+        "ghcr.io/pasturestack/efs-storage-driver:v0.11.2"
+      ],
+      "updatedImages": [
+        "ghcr.io/pasturestack/efs-storage-driver:v0.11.2"
+      ]
+    },
+    {
+      "template": "container-crontab",
+      "revision": 5,
+      "images": [
+        "ghcr.io/pasturestack/container-cron:v0.6.3"
+      ],
+      "updatedImages": [
+        "ghcr.io/pasturestack/container-cron:v0.6.3"
+      ]
+    },
+    {
+      "template": "container-schedule",
+      "revision": 5,
+      "images": [
+        "ghcr.io/pasturestack/container-cron:v0.6.3"
+      ],
+      "updatedImages": [
+        "ghcr.io/pasturestack/container-cron:v0.6.3"
+      ]
+    },
+    {
+      "template": "ecr-credential-sync",
+      "revision": 5,
+      "images": [
+        "ghcr.io/pasturestack/ecr-credential-sync:v3.1.7"
+      ],
+      "updatedImages": [
+        "ghcr.io/pasturestack/ecr-credential-sync:v3.1.7"
+      ]
+    },
+    {
+      "template": "healthcheck",
+      "revision": 8,
+      "images": [
+        "ghcr.io/pasturestack/metadata-healthcheck:v0.3.23"
+      ],
+      "updatedImages": [
+        "ghcr.io/pasturestack/metadata-healthcheck:v0.3.23"
+      ]
+    },
+    {
+      "template": "ipsec-overlay",
+      "revision": 18,
+      "images": [
+        "ghcr.io/pasturestack/ipsec-vxlan-overlay-network:v0.14.46"
+      ],
+      "updatedImages": [
+        "ghcr.io/pasturestack/ipsec-vxlan-overlay-network:v0.14.46"
+      ]
+    },
+    {
+      "template": "layer-2-flat-network",
+      "revision": 12,
+      "images": [
+        "ghcr.io/pasturestack/ipsec-vxlan-overlay-network:v0.14.46"
+      ],
+      "updatedImages": [
+        "ghcr.io/pasturestack/ipsec-vxlan-overlay-network:v0.14.46"
+      ]
+    },
+    {
+      "template": "network-diagnostics",
+      "revision": 4,
+      "images": [
+        "ghcr.io/pasturestack/network-diagnostics-agent:v0.2.2",
+        "ghcr.io/pasturestack/network-diagnostics-service:v0.2.2"
+      ],
+      "updatedImages": [
+        "ghcr.io/pasturestack/network-diagnostics-agent:v0.2.2",
+        "ghcr.io/pasturestack/network-diagnostics-service:v0.2.2"
+      ]
+    },
+    {
+      "template": "network-services",
+      "revision": 17,
+      "images": [
+        "ghcr.io/pasturestack/internal-dns:v0.17.17",
+        "ghcr.io/pasturestack/metadata-service:v0.10.9",
+        "ghcr.io/pasturestack/network-plugin-manager:v0.8.26"
+      ],
+      "updatedImages": [
+        "ghcr.io/pasturestack/internal-dns:v0.17.17",
+        "ghcr.io/pasturestack/metadata-service:v0.10.9",
+        "ghcr.io/pasturestack/network-plugin-manager:v0.8.26"
+      ]
+    },
+    {
+      "template": "nfs-storage",
+      "revision": 4,
+      "images": [
+        "ghcr.io/pasturestack/nfs-storage-driver:v0.11.2"
+      ],
+      "updatedImages": [
+        "ghcr.io/pasturestack/nfs-storage-driver:v0.11.2"
+      ]
+    },
+    {
+      "template": "per-host-subnet-network",
+      "revision": 10,
+      "images": [
+        "ghcr.io/pasturestack/ipsec-vxlan-overlay-network:v0.14.46"
+      ],
+      "updatedImages": [
+        "ghcr.io/pasturestack/ipsec-vxlan-overlay-network:v0.14.46"
+      ]
+    },
+    {
+      "template": "resource-scheduler",
+      "revision": 11,
+      "images": [
+        "ghcr.io/pasturestack/resource-scheduler:v0.8.26"
+      ],
+      "updatedImages": [
+        "ghcr.io/pasturestack/resource-scheduler:v0.8.26"
+      ]
+    },
+    {
+      "template": "route53-dns-sync",
+      "revision": 4,
+      "images": [
+        "ghcr.io/pasturestack/external-dns-sync:v0.8.2"
+      ],
+      "updatedImages": [
+        "ghcr.io/pasturestack/external-dns-sync:v0.8.2"
+      ]
+    },
+    {
+      "template": "system-image-preloader",
+      "revision": 6,
+      "images": [
+        "ghcr.io/pasturestack/system-image-preloader:v0.3.5"
+      ],
+      "updatedImages": [
+        "ghcr.io/pasturestack/system-image-preloader:v0.3.5"
+      ]
+    },
+    {
+      "template": "vault-volume-driver",
+      "revision": 7,
+      "images": [
+        "ghcr.io/pasturestack/secrets-flexvolume-plugin:v0.2.3",
+        "ghcr.io/pasturestack/vault-secrets-bridge:v0.1.4"
+      ],
+      "updatedImages": [
+        "ghcr.io/pasturestack/vault-secrets-bridge:v0.1.4"
+      ]
+    },
+    {
+      "template": "vxlan-overlay-network",
+      "revision": 11,
+      "images": [
+        "ghcr.io/pasturestack/ipsec-vxlan-overlay-network:v0.14.46"
+      ],
+      "updatedImages": [
+        "ghcr.io/pasturestack/ipsec-vxlan-overlay-network:v0.14.46"
+      ]
+    }
+  ]
+}

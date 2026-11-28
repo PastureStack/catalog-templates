@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: MIT
 name: Container Crontab Compatibility
 description: Upgrade an installed legacy Container Crontab service without creating a second scheduler.
-version: v0.6.2
+version: v0.6.3
 category: System
 maintainer: PastureStack contributors
 license: MIT maintenance; retained upstream revision and image licenses remain independent

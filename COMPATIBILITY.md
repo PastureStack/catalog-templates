@@ -2,10 +2,11 @@
 
 The catalog format requires established `rancher-compose.yml` filenames and version-gating keys containing the historical product identifier. Existing servers and catalog-service schemas consume these values literally, so they remain compatibility contracts rather than PastureStack branding.
 
-Historical template revisions are preserved in Git history, not exposed from
-the current catalog tree. A template returns to the current tree only after
-each executable image has a reviewed source, license boundary, semantic version
-tag, architecture, vulnerability result, and deployment test. Published
+Reviewed historical numeric revisions remain in the current catalog tree for
+exact version lookup, upgrade and rollback selection. Other historical templates
+remain in Git history and return only after each executable image has a reviewed
+source, license boundary, semantic version tag, architecture, vulnerability
+result, and deployment test. Published
 version tags are never overwritten, and release digests remain verification
 evidence outside deployable references. Never substitute an unrelated image
 merely to make a template pull successfully.

@@ -78,6 +78,8 @@ jobs:
           python -m flake8 integration/core
 
           bash scripts/audit-deployable-images
+          python scripts/test-release-targets.py
+          python scripts/check-release-targets.py
           python scripts/check-catalog-version-labels.py
           python scripts/check-firewall-backend-contract.py
           python scripts/check-cron-compatibility-contract.py
