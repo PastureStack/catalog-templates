@@ -782,7 +782,8 @@ def test_catalog_compose_shapes_are_runtime_compatible():
     assert 'RANCHER_DEBUG' not in nfs_docker
     assert 'io.rancher.scheduler.global' in nfs_docker
     assert 'io.rancher.container.create_agent' in nfs_docker
-    assert '/var/lib/pasturestack/volumes:/var/lib/pasturestack/volumes:shared' in (
+    assert ('/var/lib/pasturestack/volumes:'
+            '/var/lib/pasturestack/volumes:shared') in (
         nfs_docker)
     assert 'minimum_rancher_version: v1.6.15-rc1' in nfs_platform
     assert 'default: retain' in nfs_platform
