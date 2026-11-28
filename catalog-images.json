@@ -3416,6 +3416,869 @@
         "qualifiedCodeAbsentVexPairs": 3
       },
       "reviewedAt": "2026-11-15"
+    },
+    {
+      "sourcePath": "Dockerfile",
+      "registryPage": "https://github.com/orgs/PastureStack/packages/container/package/network-diagnostics-agent",
+      "licenseBoundary": "Inherited Apache-2.0 source and image; Go toolchain material retains its upstream license and notice",
+      "platforms": [
+        "linux/amd64"
+      ],
+      "reference": "ghcr.io/pasturestack/network-diagnostics-agent:v0.2.2",
+      "sourceRepository": "https://github.com/PastureStack/network-diagnostics-agent",
+      "sourceCommit": "ec16768c2e60f156d3ea0d14baede534f9f40803",
+      "manifestDigest": "sha256:c7c0bed6ff5e65fbec018ee442a931be8cf3eb3b9c8bade3820fccc26662c2ac",
+      "publicationStatus": "published",
+      "reviewedAt": "2026-11-29",
+      "sbom": {
+        "status": "published",
+        "url": "https://github.com/PastureStack/network-diagnostics-agent/releases/download/v0.2.2/image.cdx.json",
+        "sha256": "837677ffd7b4cf6422305550066db5c304789d2ddaf3e17c64e05649566c8630"
+      },
+      "vulnerabilityScan": {
+        "status": "passed",
+        "scope": "exact published runtime; original raw and qualified reports retained separately; applicable counts",
+        "critical": 0,
+        "high": 0,
+        "secrets": 0,
+        "rawFindings": 0,
+        "remainingFindings": 0,
+        "remainingCves": [],
+        "raw": {
+          "url": "https://github.com/PastureStack/network-diagnostics-agent/releases/download/v0.2.2/image-security.json",
+          "sha256": "4ac94517065da1277b2e50d7979a72f6efce154dae52e1e821857d54bcaf0c16"
+        },
+        "effective": {
+          "url": "https://github.com/PastureStack/network-diagnostics-agent/releases/download/v0.2.2/image-security.json",
+          "sha256": "4ac94517065da1277b2e50d7979a72f6efce154dae52e1e821857d54bcaf0c16"
+        },
+        "evidence": "https://github.com/PastureStack/network-diagnostics-agent/releases/tag/v0.2.2",
+        "applicableFixable": 0
+      },
+      "publicationVerification": {
+        "status": "verified",
+        "source": "anonymous OCI manifest/config producer and SHA256-checked runtime SBOM; raw/effective scan image identity bound to the published config",
+        "anonymousReadback": true
+      }
+    },
+    {
+      "sourcePath": "Dockerfile",
+      "registryPage": "https://github.com/orgs/PastureStack/packages/container/package/network-diagnostics-service",
+      "licenseBoundary": "Apache-2.0 applies only to the new PastureStack root commit and image; historical unlicensed upstream source and history are excluded",
+      "platforms": [
+        "linux/amd64"
+      ],
+      "reference": "ghcr.io/pasturestack/network-diagnostics-service:v0.2.2",
+      "sourceRepository": "https://github.com/PastureStack/network-diagnostics-service",
+      "sourceCommit": "64d1ddb3cd7024eea1dabc9cf6ccf8c5dcee7926",
+      "manifestDigest": "sha256:38f7e4eedfbe46aacc90c035f5eafc28eda753cb524627688ccde3e12447d419",
+      "publicationStatus": "published",
+      "reviewedAt": "2026-11-29",
+      "sbom": {
+        "status": "published",
+        "url": "https://github.com/PastureStack/network-diagnostics-service/releases/download/v0.2.2/image.cdx.json",
+        "sha256": "33361eafc69a3cf18fe54d7b8af37df5ea2bb83011b975a044dc541444b32ac9"
+      },
+      "vulnerabilityScan": {
+        "status": "passed",
+        "scope": "exact published runtime; original raw and qualified reports retained separately; applicable counts",
+        "critical": 0,
+        "high": 0,
+        "secrets": 0,
+        "rawFindings": 0,
+        "remainingFindings": 0,
+        "remainingCves": [],
+        "raw": {
+          "url": "https://github.com/PastureStack/network-diagnostics-service/releases/download/v0.2.2/image-security.json",
+          "sha256": "ca96ff8a5ba9230ef7a9464f7c01e1fbbdca0b16d606e06298d87f1e5565fd0e"
+        },
+        "effective": {
+          "url": "https://github.com/PastureStack/network-diagnostics-service/releases/download/v0.2.2/image-security.json",
+          "sha256": "ca96ff8a5ba9230ef7a9464f7c01e1fbbdca0b16d606e06298d87f1e5565fd0e"
+        },
+        "evidence": "https://github.com/PastureStack/network-diagnostics-service/releases/tag/v0.2.2",
+        "applicableFixable": 0
+      },
+      "publicationVerification": {
+        "status": "verified",
+        "source": "anonymous OCI manifest/config producer and SHA256-checked runtime SBOM; raw/effective scan image identity bound to the published config",
+        "anonymousReadback": true
+      }
+    },
+    {
+      "sourcePath": "runtime/nfs/image/nfs/Dockerfile",
+      "registryPage": "https://github.com/orgs/PastureStack/packages/container/package/nfs-storage-driver",
+      "licenseBoundary": "Apache-2.0 source and image; bundled Ubuntu, NFS client, and other packages retain their upstream licenses and notices",
+      "platforms": [
+        "linux/amd64"
+      ],
+      "reference": "ghcr.io/pasturestack/nfs-storage-driver:v0.11.2",
+      "sourceRepository": "https://github.com/PastureStack/storage-plugins",
+      "sourceCommit": "5bde93e6845bd6bd8d9b01cf68bd0fdd4a1e1e84",
+      "manifestDigest": "sha256:9991451e7e65ac1196cea959f96b138d6518323505e2aca96424f23599b2f933",
+      "publicationStatus": "published",
+      "reviewedAt": "2026-11-29",
+      "sbom": {
+        "status": "published",
+        "url": "https://github.com/PastureStack/storage-plugins/releases/download/v0.11.2/nfs-storage-driver-sbom.cdx.json",
+        "sha256": "66f5260eda1038360ac45330486dfd89514954c49ffbd7f35dc1016ffcf0f5f6"
+      },
+      "vulnerabilityScan": {
+        "status": "passed",
+        "scope": "exact published runtime; original raw and qualified reports retained separately; applicable counts",
+        "critical": 0,
+        "high": 0,
+        "secrets": 0,
+        "rawFindings": 0,
+        "remainingFindings": 0,
+        "remainingCves": [],
+        "raw": {
+          "url": "https://github.com/PastureStack/storage-plugins/releases/download/v0.11.2/nfs-storage-driver-security.json",
+          "sha256": "7dcfe176cda7acddbd2a163a88ff21b65fbe06547ab9fc340c468701f0aad5a7"
+        },
+        "effective": {
+          "url": "https://github.com/PastureStack/storage-plugins/releases/download/v0.11.2/nfs-storage-driver-security.json",
+          "sha256": "7dcfe176cda7acddbd2a163a88ff21b65fbe06547ab9fc340c468701f0aad5a7"
+        },
+        "evidence": "https://github.com/PastureStack/storage-plugins/releases/tag/v0.11.2",
+        "applicableFixable": 0
+      },
+      "publicationVerification": {
+        "status": "verified",
+        "source": "anonymous OCI manifest/config producer and SHA256-checked runtime SBOM; raw/effective scan image identity bound to the published config",
+        "anonymousReadback": true
+      }
+    },
+    {
+      "sourcePath": "runtime/nfs/image/ebs/Dockerfile",
+      "registryPage": "https://github.com/orgs/PastureStack/packages/container/package/ebs-storage-driver",
+      "licenseBoundary": "Apache-2.0 source and image; bundled Ubuntu, AWS CLI, filesystem tools, and other packages retain their upstream licenses and notices",
+      "platforms": [
+        "linux/amd64"
+      ],
+      "reference": "ghcr.io/pasturestack/ebs-storage-driver:v0.11.2",
+      "sourceRepository": "https://github.com/PastureStack/storage-plugins",
+      "sourceCommit": "5bde93e6845bd6bd8d9b01cf68bd0fdd4a1e1e84",
+      "manifestDigest": "sha256:7be9b942857e9800330ccec2dac51a7c8b47924759ee0bc5a926138ce0b7e7d8",
+      "publicationStatus": "published",
+      "reviewedAt": "2026-11-29",
+      "sbom": {
+        "status": "published",
+        "url": "https://github.com/PastureStack/storage-plugins/releases/download/v0.11.2/ebs-storage-driver-sbom.cdx.json",
+        "sha256": "4b06474f8335a0bf8ec7fdf389e7b0440e69dd3ef1d1e384b277b8e348d39f57"
+      },
+      "vulnerabilityScan": {
+        "status": "passed",
+        "scope": "exact published runtime; original raw and qualified reports retained separately; applicable counts",
+        "critical": 0,
+        "high": 0,
+        "secrets": 0,
+        "rawFindings": 0,
+        "remainingFindings": 0,
+        "remainingCves": [],
+        "raw": {
+          "url": "https://github.com/PastureStack/storage-plugins/releases/download/v0.11.2/ebs-storage-driver-security.json",
+          "sha256": "418d6dad6136a539bead9b21044d1cd5cfdb66b6beb3dce44abad99019dc0fb6"
+        },
+        "effective": {
+          "url": "https://github.com/PastureStack/storage-plugins/releases/download/v0.11.2/ebs-storage-driver-security.json",
+          "sha256": "418d6dad6136a539bead9b21044d1cd5cfdb66b6beb3dce44abad99019dc0fb6"
+        },
+        "evidence": "https://github.com/PastureStack/storage-plugins/releases/tag/v0.11.2",
+        "applicableFixable": 0
+      },
+      "publicationVerification": {
+        "status": "verified",
+        "source": "anonymous OCI manifest/config producer and SHA256-checked runtime SBOM; raw/effective scan image identity bound to the published config",
+        "anonymousReadback": true
+      }
+    },
+    {
+      "sourcePath": "runtime/nfs/image/efs/Dockerfile",
+      "registryPage": "https://github.com/orgs/PastureStack/packages/container/package/efs-storage-driver",
+      "licenseBoundary": "Apache-2.0 source and image; bundled Ubuntu, AWS CLI, NFS client, and other packages retain their upstream licenses and notices",
+      "platforms": [
+        "linux/amd64"
+      ],
+      "reference": "ghcr.io/pasturestack/efs-storage-driver:v0.11.2",
+      "sourceRepository": "https://github.com/PastureStack/storage-plugins",
+      "sourceCommit": "5bde93e6845bd6bd8d9b01cf68bd0fdd4a1e1e84",
+      "manifestDigest": "sha256:9ad4507c77537410f7b989a0de4ac2dd1a9d47d8e773fcad2483501d0e8ec2d5",
+      "publicationStatus": "published",
+      "reviewedAt": "2026-11-29",
+      "sbom": {
+        "status": "published",
+        "url": "https://github.com/PastureStack/storage-plugins/releases/download/v0.11.2/efs-storage-driver-sbom.cdx.json",
+        "sha256": "afa9363161e441a56a24e4aa2adf9ecd2990aefd312d4fa99b3c46d69b06d67e"
+      },
+      "vulnerabilityScan": {
+        "status": "passed",
+        "scope": "exact published runtime; original raw and qualified reports retained separately; applicable counts",
+        "critical": 0,
+        "high": 0,
+        "secrets": 0,
+        "rawFindings": 0,
+        "remainingFindings": 0,
+        "remainingCves": [],
+        "raw": {
+          "url": "https://github.com/PastureStack/storage-plugins/releases/download/v0.11.2/efs-storage-driver-security.json",
+          "sha256": "56eb9f8554d0008d29b2086fd60a2594a464736f11c2c46262794e8ed7960ed4"
+        },
+        "effective": {
+          "url": "https://github.com/PastureStack/storage-plugins/releases/download/v0.11.2/efs-storage-driver-security.json",
+          "sha256": "56eb9f8554d0008d29b2086fd60a2594a464736f11c2c46262794e8ed7960ed4"
+        },
+        "evidence": "https://github.com/PastureStack/storage-plugins/releases/tag/v0.11.2",
+        "applicableFixable": 0
+      },
+      "publicationVerification": {
+        "status": "verified",
+        "source": "anonymous OCI manifest/config producer and SHA256-checked runtime SBOM; raw/effective scan image identity bound to the published config",
+        "anonymousReadback": true
+      }
+    },
+    {
+      "sourcePath": "package/linux/amd64/Dockerfile",
+      "registryPage": "https://github.com/orgs/PastureStack/packages/container/package/internal-dns",
+      "licenseBoundary": "Apache-2.0 source and image; Ubuntu packages and bundled dependencies retain their upstream licenses",
+      "platforms": [
+        "linux/amd64"
+      ],
+      "reference": "ghcr.io/pasturestack/internal-dns:v0.17.17",
+      "sourceRepository": "https://github.com/PastureStack/internal-dns",
+      "sourceCommit": "60368c294ebe52bed625453e35c567ae44e2a9fa",
+      "manifestDigest": "sha256:6d2cc3f1c6fcca20b555081910c02a1cfeb5a7f895bb09aebf71ab45123b3291",
+      "publicationStatus": "published",
+      "reviewedAt": "2026-11-29",
+      "sbom": {
+        "status": "published",
+        "url": "https://github.com/PastureStack/internal-dns/releases/download/v0.17.17/image.cdx.json",
+        "sha256": "eb50541fe1aa0c3a9ef07cc755ae282f854aa9c9e4fff4c13c7ea93079d3b44e"
+      },
+      "vulnerabilityScan": {
+        "status": "passed-with-tracked-unfixed-findings",
+        "scope": "exact published runtime; original raw and qualified reports retained separately; applicable counts",
+        "critical": 0,
+        "high": 0,
+        "secrets": 0,
+        "rawFindings": 61,
+        "remainingFindings": 48,
+        "remainingCves": [
+          "CVE-2024-56433",
+          "CVE-2026-102473",
+          "CVE-2026-102474",
+          "CVE-2026-105712",
+          "CVE-2026-107161",
+          "CVE-2026-107493",
+          "CVE-2026-121876",
+          "CVE-2026-18477",
+          "CVE-2026-18508",
+          "CVE-2026-40228",
+          "CVE-2026-48959",
+          "CVE-2026-48962",
+          "CVE-2026-67693",
+          "CVE-2026-76642",
+          "CVE-2026-78408",
+          "CVE-2026-78410",
+          "CVE-2026-88647",
+          "CVE-2026-88648",
+          "CVE-2026-95184",
+          "CVE-2026-95210",
+          "CVE-2026-9538"
+        ],
+        "raw": {
+          "url": "https://github.com/PastureStack/internal-dns/releases/download/v0.17.17/image-security.json",
+          "sha256": "9a9a13eacb301103e05907d130e78a9e8824809541e80e58180e70a8435d597a"
+        },
+        "effective": {
+          "url": "https://github.com/PastureStack/internal-dns/releases/download/v0.17.17/image-security.effective.json",
+          "sha256": "41c89bbb86d5369167a2ec47d6e48b92ba94233954d99568ccf3047241d7ba3a"
+        },
+        "evidence": "https://github.com/PastureStack/internal-dns/releases/tag/v0.17.17",
+        "applicableFixable": 0
+      },
+      "publicationVerification": {
+        "status": "verified",
+        "source": "anonymous OCI manifest/config producer and SHA256-checked runtime SBOM; raw/effective scan image identity bound to the published config",
+        "anonymousReadback": true
+      }
+    },
+    {
+      "sourcePath": "package/Dockerfile",
+      "registryPage": "https://github.com/orgs/PastureStack/packages/container/package/network-plugin-manager",
+      "licenseBoundary": "Apache-2.0 source and image; bundled Alpine, Docker CLI, and other packages retain their upstream licenses and notices",
+      "platforms": [
+        "linux/amd64"
+      ],
+      "reference": "ghcr.io/pasturestack/network-plugin-manager:v0.8.26",
+      "sourceRepository": "https://github.com/PastureStack/network-plugin-manager",
+      "sourceCommit": "92561d034990593cfb60becd07e3dc66fd6177bd",
+      "manifestDigest": "sha256:e5de6fb87568249aabcb7ddc6b98032443134c9f538e7c26df72bf987b265116",
+      "publicationStatus": "published",
+      "reviewedAt": "2026-11-29",
+      "sbom": {
+        "status": "published",
+        "url": "https://github.com/PastureStack/network-plugin-manager/releases/download/v0.8.26/network-plugin-manager-0.8.26-image.cdx.json",
+        "sha256": "47d958db723423ad87dfb27f059c8651a6f22e98960ef141ba6db71697fa6ade"
+      },
+      "vulnerabilityScan": {
+        "status": "passed",
+        "scope": "exact published runtime; original raw and qualified reports retained separately; applicable counts",
+        "critical": 0,
+        "high": 0,
+        "secrets": 0,
+        "rawFindings": 0,
+        "remainingFindings": 0,
+        "remainingCves": [],
+        "raw": {
+          "url": "https://github.com/PastureStack/network-plugin-manager/releases/download/v0.8.26/runtime-readback-20261129-raw.json",
+          "sha256": "6fd792e7a694ba9b996a2f6e5b25c22d9d7e58934c73044dfd4886dc07861b4d"
+        },
+        "effective": {
+          "url": "https://github.com/PastureStack/network-plugin-manager/releases/download/v0.8.26/runtime-readback-20261129-effective.json",
+          "sha256": "6fd792e7a694ba9b996a2f6e5b25c22d9d7e58934c73044dfd4886dc07861b4d"
+        },
+        "evidence": "https://github.com/PastureStack/network-plugin-manager/releases/tag/v0.8.26",
+        "applicableFixable": 0
+      },
+      "publicationVerification": {
+        "status": "verified",
+        "source": "anonymous OCI manifest/config producer and SHA256-checked runtime SBOM; raw/effective scan image identity bound to the published config",
+        "anonymousReadback": true
+      }
+    },
+    {
+      "sourcePath": "package/Dockerfile",
+      "registryPage": "https://github.com/orgs/PastureStack/packages/container/package/metadata-service",
+      "licenseBoundary": "Apache-2.0 source and image; Ubuntu packages and bundled dependencies retain their upstream licenses",
+      "platforms": [
+        "linux/amd64"
+      ],
+      "reference": "ghcr.io/pasturestack/metadata-service:v0.10.9",
+      "sourceRepository": "https://github.com/PastureStack/metadata-service",
+      "sourceCommit": "d7c360963757df78595c1ae3486088047379143d",
+      "manifestDigest": "sha256:8af6c17066cb986451c323b00afe75e6f70d72e3ca80cf6845936b2b47baf16d",
+      "publicationStatus": "published",
+      "reviewedAt": "2026-11-29",
+      "sbom": {
+        "status": "published",
+        "url": "https://github.com/PastureStack/metadata-service/releases/download/v0.10.9/image.cdx.json",
+        "sha256": "b157316293930af6817923dadb39d89061bb7e30accc9380858b88c6ba39ad35"
+      },
+      "vulnerabilityScan": {
+        "status": "passed-with-tracked-unfixed-findings",
+        "scope": "exact published runtime; original raw and qualified reports retained separately; applicable counts",
+        "critical": 0,
+        "high": 0,
+        "secrets": 0,
+        "rawFindings": 51,
+        "remainingFindings": 41,
+        "remainingCves": [
+          "CVE-2024-56433",
+          "CVE-2026-102473",
+          "CVE-2026-102474",
+          "CVE-2026-105712",
+          "CVE-2026-107493",
+          "CVE-2026-121876",
+          "CVE-2026-18477",
+          "CVE-2026-18508",
+          "CVE-2026-40228",
+          "CVE-2026-48959",
+          "CVE-2026-48962",
+          "CVE-2026-76642",
+          "CVE-2026-78408",
+          "CVE-2026-78410",
+          "CVE-2026-9538"
+        ],
+        "raw": {
+          "url": "https://github.com/PastureStack/metadata-service/releases/download/v0.10.9/image-security.json",
+          "sha256": "ecb30dfe882e265cdcaeee1dc7ba46e4fe96d81f302ff6f234a3fd4aba1c9704"
+        },
+        "effective": {
+          "url": "https://github.com/PastureStack/metadata-service/releases/download/v0.10.9/image-security.effective.json",
+          "sha256": "87abaf8cf4431ea3c7a2d2087d6dd27f836f71a02103787a22dce32ce6fef886"
+        },
+        "evidence": "https://github.com/PastureStack/metadata-service/releases/tag/v0.10.9",
+        "applicableFixable": 0
+      },
+      "publicationVerification": {
+        "status": "verified",
+        "source": "anonymous OCI manifest/config producer and SHA256-checked runtime SBOM; raw/effective scan image identity bound to the published config",
+        "anonymousReadback": true
+      }
+    },
+    {
+      "sourcePath": "package/Dockerfile",
+      "registryPage": "https://github.com/orgs/PastureStack/packages/container/package/metadata-healthcheck",
+      "licenseBoundary": "Apache-2.0 source and image; bundled Ubuntu and HAProxy packages retain their upstream licenses",
+      "platforms": [
+        "linux/amd64"
+      ],
+      "reference": "ghcr.io/pasturestack/metadata-healthcheck:v0.3.23",
+      "sourceRepository": "https://github.com/PastureStack/metadata-healthcheck",
+      "sourceCommit": "4e99d7d9b6047412ec4a5923e65023f02fd68697",
+      "manifestDigest": "sha256:b6c073d20fcfdb9a525dbd40c9dc533604300fd210f8b38c073297752dbcc7b5",
+      "publicationStatus": "published",
+      "reviewedAt": "2026-11-29",
+      "sbom": {
+        "status": "published",
+        "url": "https://github.com/PastureStack/metadata-healthcheck/releases/download/v0.3.23/image.cdx.json",
+        "sha256": "f4abcef32a9b947a6fb50342940d1e97989a1b358c5b60d5b385d30876442d82"
+      },
+      "vulnerabilityScan": {
+        "status": "passed-with-tracked-unfixed-findings",
+        "scope": "exact published runtime; original raw and qualified reports retained separately; applicable counts",
+        "critical": 0,
+        "high": 0,
+        "secrets": 0,
+        "rawFindings": 60,
+        "remainingFindings": 48,
+        "remainingCves": [
+          "CVE-2024-56433",
+          "CVE-2026-102473",
+          "CVE-2026-102474",
+          "CVE-2026-105712",
+          "CVE-2026-107161",
+          "CVE-2026-107493",
+          "CVE-2026-121876",
+          "CVE-2026-18477",
+          "CVE-2026-18508",
+          "CVE-2026-40228",
+          "CVE-2026-48959",
+          "CVE-2026-48962",
+          "CVE-2026-67693",
+          "CVE-2026-76642",
+          "CVE-2026-78408",
+          "CVE-2026-78410",
+          "CVE-2026-88647",
+          "CVE-2026-88648",
+          "CVE-2026-95184",
+          "CVE-2026-95210",
+          "CVE-2026-9538"
+        ],
+        "raw": {
+          "url": "https://github.com/PastureStack/metadata-healthcheck/releases/download/v0.3.23/image-security.json",
+          "sha256": "de8a17aa9564c1432b9bd089bb43bde5730323b6c8522f50207a0f4443f4c38c"
+        },
+        "effective": {
+          "url": "https://github.com/PastureStack/metadata-healthcheck/releases/download/v0.3.23/image-security.effective.json",
+          "sha256": "79417aa77d7b45d698a9b5a5aa4c45a47cd4e8e8b436bd9ffbbdef709721f171"
+        },
+        "evidence": "https://github.com/PastureStack/metadata-healthcheck/releases/tag/v0.3.23",
+        "applicableFixable": 0
+      },
+      "publicationVerification": {
+        "status": "verified",
+        "source": "anonymous OCI manifest/config producer and SHA256-checked runtime SBOM; raw/effective scan image identity bound to the published config",
+        "anonymousReadback": true
+      }
+    },
+    {
+      "sourcePath": "package/Dockerfile",
+      "registryPage": "https://github.com/orgs/PastureStack/packages/container/package/external-dns-sync",
+      "licenseBoundary": "Apache-2.0 source and image; bundled Ubuntu and vendored Go dependencies retain their upstream licenses and notices",
+      "platforms": [
+        "linux/amd64"
+      ],
+      "reference": "ghcr.io/pasturestack/external-dns-sync:v0.8.2",
+      "sourceRepository": "https://github.com/PastureStack/external-dns-sync",
+      "sourceCommit": "89d8af8105937f71d79a485d55c93c834e2c34e4",
+      "manifestDigest": "sha256:289e0321607a57990d92c801ab58ddc637bbefb7a97f314e3a2a9c86b2105048",
+      "publicationStatus": "published",
+      "reviewedAt": "2026-11-29",
+      "sbom": {
+        "status": "published",
+        "url": "https://github.com/PastureStack/external-dns-sync/releases/download/v0.8.2/runtime.cdx.json",
+        "sha256": "86b1e8f5d516165863414d8982b419ee515321be1914c841aedc10a09d5a0f93"
+      },
+      "vulnerabilityScan": {
+        "status": "passed",
+        "scope": "exact published runtime; original raw and qualified reports retained separately; applicable counts",
+        "critical": 0,
+        "high": 0,
+        "secrets": 0,
+        "rawFindings": 0,
+        "remainingFindings": 0,
+        "remainingCves": [],
+        "raw": {
+          "url": "https://github.com/PastureStack/external-dns-sync/releases/download/v0.8.2/runtime-security.json",
+          "sha256": "6d233fadf6c3f9cc956bb2d3e9e62a0052382e66321202a062ca25b055972c5d"
+        },
+        "effective": {
+          "url": "https://github.com/PastureStack/external-dns-sync/releases/download/v0.8.2/runtime-security.json",
+          "sha256": "6d233fadf6c3f9cc956bb2d3e9e62a0052382e66321202a062ca25b055972c5d"
+        },
+        "evidence": "https://github.com/PastureStack/external-dns-sync/releases/tag/v0.8.2",
+        "applicableFixable": 0
+      },
+      "publicationVerification": {
+        "status": "verified",
+        "source": "anonymous OCI manifest/config producer and SHA256-checked runtime SBOM; raw/effective scan image identity bound to the published config",
+        "anonymousReadback": true
+      }
+    },
+    {
+      "sourcePath": "Dockerfile",
+      "registryPage": "https://github.com/orgs/PastureStack/packages/container/package/system-image-preloader",
+      "licenseBoundary": "Apache-2.0 source and image; bundled Ubuntu, Docker CLI, yq, gomplate, and other dependencies retain their upstream licenses and notices",
+      "platforms": [
+        "linux/amd64"
+      ],
+      "reference": "ghcr.io/pasturestack/system-image-preloader:v0.3.5",
+      "sourceRepository": "https://github.com/PastureStack/system-image-preloader",
+      "sourceCommit": "7d024ffa063932673fc05b07c22306c941ec2ad5",
+      "manifestDigest": "sha256:85e6247d340f8037bb21e6eea6ea16d602ec6d3072067fecf00fb8a55e65ab3a",
+      "publicationStatus": "published",
+      "reviewedAt": "2026-11-29",
+      "sbom": {
+        "status": "published",
+        "url": "https://github.com/PastureStack/system-image-preloader/releases/download/v0.3.5/system-image-preloader-sbom.cdx.json",
+        "sha256": "f9bec25a8ba6c45c0594def2ad68a0ed46c2c6bb0a6777b60f78a22e05b8aebe"
+      },
+      "vulnerabilityScan": {
+        "status": "passed-with-tracked-unfixed-findings",
+        "scope": "exact published runtime; original raw and qualified reports retained separately; applicable counts",
+        "critical": 0,
+        "high": 0,
+        "secrets": 0,
+        "rawFindings": 74,
+        "remainingFindings": 50,
+        "remainingCves": [
+          "CVE-2024-56433",
+          "CVE-2025-9403",
+          "CVE-2026-102473",
+          "CVE-2026-102474",
+          "CVE-2026-105712",
+          "CVE-2026-107161",
+          "CVE-2026-107493",
+          "CVE-2026-121876",
+          "CVE-2026-18477",
+          "CVE-2026-18508",
+          "CVE-2026-40228",
+          "CVE-2026-48959",
+          "CVE-2026-48962",
+          "CVE-2026-67693",
+          "CVE-2026-76642",
+          "CVE-2026-78408",
+          "CVE-2026-78410",
+          "CVE-2026-88647",
+          "CVE-2026-88648",
+          "CVE-2026-95184",
+          "CVE-2026-95210",
+          "CVE-2026-9538"
+        ],
+        "raw": {
+          "url": "https://github.com/PastureStack/system-image-preloader/releases/download/v0.3.5/system-image-preloader-security.json",
+          "sha256": "e9a047e2ca95d4acab74fd30ff210fc2367058ce41034ba6a6f60103ca33cad8"
+        },
+        "effective": {
+          "url": "https://github.com/PastureStack/system-image-preloader/releases/download/v0.3.5/system-image-preloader-security-effective.json",
+          "sha256": "d58afc36865f2262e55441d5d7dd81c5088310b4ce77cc22911c66d7e70a58c5"
+        },
+        "evidence": "https://github.com/PastureStack/system-image-preloader/releases/tag/v0.3.5",
+        "applicableFixable": 0
+      },
+      "publicationVerification": {
+        "status": "verified",
+        "source": "anonymous OCI manifest/config producer and SHA256-checked runtime SBOM; raw/effective scan image identity bound to the published config",
+        "anonymousReadback": true
+      }
+    },
+    {
+      "sourcePath": "package/Dockerfile",
+      "registryPage": "https://github.com/orgs/PastureStack/packages/container/package/vault-secrets-bridge",
+      "licenseBoundary": "Apache-2.0 source and image; bundled Ubuntu, Go toolchain, and CA certificate packages retain their upstream licenses and notices",
+      "platforms": [
+        "linux/amd64"
+      ],
+      "reference": "ghcr.io/pasturestack/vault-secrets-bridge:v0.1.4",
+      "sourceRepository": "https://github.com/PastureStack/vault-secrets-bridge",
+      "sourceCommit": "dbb8588353085fb40e84deb34a375d53162beb47",
+      "manifestDigest": "sha256:cb205d784aaa289de893d9839c758e1de5cea7e3b7ac02ea2055cdb6e3f18fba",
+      "publicationStatus": "published",
+      "reviewedAt": "2026-11-29",
+      "sbom": {
+        "status": "published",
+        "url": "https://github.com/PastureStack/vault-secrets-bridge/releases/download/v0.1.4/vault-secrets-bridge-sbom.cdx.json",
+        "sha256": "36c0538fae8e74d9baca243b7bc801bad67e31d9e73c9677bfc419ecbf319b4c"
+      },
+      "vulnerabilityScan": {
+        "status": "passed-with-tracked-unfixed-findings",
+        "scope": "exact published runtime; original raw and qualified reports retained separately; applicable counts",
+        "critical": 0,
+        "high": 0,
+        "secrets": 0,
+        "rawFindings": 43,
+        "remainingFindings": 41,
+        "remainingCves": [
+          "CVE-2024-56433",
+          "CVE-2026-102473",
+          "CVE-2026-102474",
+          "CVE-2026-105712",
+          "CVE-2026-107493",
+          "CVE-2026-121876",
+          "CVE-2026-18477",
+          "CVE-2026-18508",
+          "CVE-2026-40228",
+          "CVE-2026-48959",
+          "CVE-2026-48962",
+          "CVE-2026-76642",
+          "CVE-2026-78408",
+          "CVE-2026-78410",
+          "CVE-2026-9538"
+        ],
+        "raw": {
+          "url": "https://github.com/PastureStack/vault-secrets-bridge/releases/download/v0.1.4/vault-secrets-bridge-security.json",
+          "sha256": "d83e7b5523091a0b07b27b9db8de3c0bb44b94b5c35d3972793114afece0b9d2"
+        },
+        "effective": {
+          "url": "https://github.com/PastureStack/vault-secrets-bridge/releases/download/v0.1.4/vault-secrets-bridge-security-backports.json",
+          "sha256": "627cb6d7a5481ae030659cd3539dd5ca7fb87cb8c2796932a9c73ea81113f7cb"
+        },
+        "evidence": "https://github.com/PastureStack/vault-secrets-bridge/releases/tag/v0.1.4",
+        "applicableFixable": 0
+      },
+      "publicationVerification": {
+        "status": "verified",
+        "source": "anonymous OCI manifest/config producer and SHA256-checked runtime SBOM; raw/effective scan image identity bound to the published config",
+        "anonymousReadback": true
+      }
+    },
+    {
+      "sourcePath": "package/Dockerfile",
+      "registryPage": "https://github.com/orgs/PastureStack/packages/container/package/ipsec-vxlan-overlay-network",
+      "licenseBoundary": "Apache-2.0 source and image; bundled Ubuntu, strongSwan, CNI, Weave, and other packages retain their upstream licenses and notices",
+      "platforms": [
+        "linux/amd64"
+      ],
+      "reference": "ghcr.io/pasturestack/ipsec-vxlan-overlay-network:v0.14.46",
+      "sourceRepository": "https://github.com/PastureStack/ipsec-vxlan-overlay-network",
+      "sourceCommit": "5f6af979d991bed3633f803e613c15cba51264ea",
+      "manifestDigest": "sha256:0ad6d3ec4f81a14fb731234e32ddc3422f4c3684cb66edcd42339e51303858ee",
+      "publicationStatus": "published",
+      "reviewedAt": "2026-11-29",
+      "sbom": {
+        "status": "published",
+        "url": "https://github.com/PastureStack/ipsec-vxlan-overlay-network/releases/download/v0.14.46/image-sbom.cdx.json",
+        "sha256": "a7d19454b63e355450205f01e7afb44410bc391a0f552160eca36020c8a5cf24"
+      },
+      "vulnerabilityScan": {
+        "status": "passed-with-tracked-unfixed-findings",
+        "scope": "exact published runtime; original raw and qualified reports retained separately; applicable counts",
+        "critical": 0,
+        "high": 0,
+        "secrets": 0,
+        "rawFindings": 71,
+        "remainingFindings": 59,
+        "remainingCves": [
+          "CVE-2024-56433",
+          "CVE-2026-102473",
+          "CVE-2026-102474",
+          "CVE-2026-105712",
+          "CVE-2026-107161",
+          "CVE-2026-107493",
+          "CVE-2026-121876",
+          "CVE-2026-18477",
+          "CVE-2026-18508",
+          "CVE-2026-40228",
+          "CVE-2026-48959",
+          "CVE-2026-48962",
+          "CVE-2026-67693",
+          "CVE-2026-76642",
+          "CVE-2026-78408",
+          "CVE-2026-78410",
+          "CVE-2026-88647",
+          "CVE-2026-88648",
+          "CVE-2026-95184",
+          "CVE-2026-95210",
+          "CVE-2026-9538"
+        ],
+        "raw": {
+          "url": "https://github.com/PastureStack/ipsec-vxlan-overlay-network/releases/download/v0.14.46/runtime-security.json",
+          "sha256": "7422fa9c23177e75626296dea9e162b7e4d337a090a9bfcdb25d8c4aaf765c7d"
+        },
+        "effective": {
+          "url": "https://github.com/PastureStack/ipsec-vxlan-overlay-network/releases/download/v0.14.46/runtime-security.effective.json",
+          "sha256": "18fcf85b4801e94d390f550fab2adff4c71492cb0bfc96d4ea575b7acbe89a87"
+        },
+        "evidence": "https://github.com/PastureStack/ipsec-vxlan-overlay-network/releases/tag/v0.14.46",
+        "applicableFixable": 0
+      },
+      "publicationVerification": {
+        "status": "verified",
+        "source": "anonymous OCI manifest/config producer and SHA256-checked runtime SBOM; raw/effective scan image identity bound to the published config",
+        "anonymousReadback": true
+      }
+    },
+    {
+      "sourcePath": "package/Dockerfile",
+      "registryPage": "https://github.com/orgs/PastureStack/packages/container/package/container-cron",
+      "licenseBoundary": "Apache-2.0 source and image; bundled Ubuntu and Go dependencies retain their upstream licenses and notices",
+      "platforms": [
+        "linux/amd64"
+      ],
+      "reference": "ghcr.io/pasturestack/container-cron:v0.6.3",
+      "sourceRepository": "https://github.com/PastureStack/container-cron",
+      "sourceCommit": "2c48239d953bfc7662d49fb10d9f1514c9293d7e",
+      "manifestDigest": "sha256:e7bf68df29f9a9fac7a6f5c41ea29f2c00c67fe7356e7f2d2e7141e12e57cfbb",
+      "publicationStatus": "published",
+      "reviewedAt": "2026-11-29",
+      "sbom": {
+        "status": "published",
+        "url": "https://github.com/PastureStack/container-cron/releases/download/v0.6.3/runtime.cdx.json",
+        "sha256": "e7ab7ece7a9f9d357b7a1fdc470342b1c04d0db3f2a721049a574aa6c304beaa"
+      },
+      "vulnerabilityScan": {
+        "status": "passed-with-tracked-unfixed-findings",
+        "scope": "exact published runtime; original raw and qualified reports retained separately; applicable counts",
+        "critical": 0,
+        "high": 0,
+        "secrets": 0,
+        "rawFindings": 43,
+        "remainingFindings": 41,
+        "remainingCves": [
+          "CVE-2024-56433",
+          "CVE-2026-102473",
+          "CVE-2026-102474",
+          "CVE-2026-105712",
+          "CVE-2026-107493",
+          "CVE-2026-121876",
+          "CVE-2026-18477",
+          "CVE-2026-18508",
+          "CVE-2026-40228",
+          "CVE-2026-48959",
+          "CVE-2026-48962",
+          "CVE-2026-76642",
+          "CVE-2026-78408",
+          "CVE-2026-78410",
+          "CVE-2026-9538"
+        ],
+        "raw": {
+          "url": "https://github.com/PastureStack/container-cron/releases/download/v0.6.3/runtime-security-raw.json",
+          "sha256": "1355d75aacb4d319b765d125eeb2a65ece250b715d6194f3aa131d98a892c341"
+        },
+        "effective": {
+          "url": "https://github.com/PastureStack/container-cron/releases/download/v0.6.3/runtime-security.json",
+          "sha256": "c1c2b6da2a72cbee3c70412c374906c7df875345102a24e3c5a455f61546cb71"
+        },
+        "evidence": "https://github.com/PastureStack/container-cron/releases/tag/v0.6.3",
+        "applicableFixable": 0
+      },
+      "publicationVerification": {
+        "status": "verified",
+        "source": "anonymous OCI manifest/config producer and SHA256-checked runtime SBOM; raw/effective scan image identity bound to the published config",
+        "anonymousReadback": true
+      }
+    },
+    {
+      "sourcePath": "package/Dockerfile",
+      "registryPage": "https://github.com/orgs/PastureStack/packages/container/package/resource-scheduler",
+      "licenseBoundary": "Apache-2.0 source and image; bundled Ubuntu and other packages retain their upstream licenses and notices",
+      "platforms": [
+        "linux/amd64"
+      ],
+      "reference": "ghcr.io/pasturestack/resource-scheduler:v0.8.26",
+      "sourceRepository": "https://github.com/PastureStack/resource-scheduler",
+      "sourceCommit": "df6911455ac2b5f146f67e53b5b12db179bfe940",
+      "manifestDigest": "sha256:7900db3f6fef27354151136764e09844d595f4fb0c3bd37ddc2a3e6f0fdc5681",
+      "publicationStatus": "published",
+      "reviewedAt": "2026-11-29",
+      "sbom": {
+        "status": "published",
+        "url": "https://github.com/PastureStack/resource-scheduler/releases/download/v0.8.26/resource-scheduler-0.8.26-image.cdx.json",
+        "sha256": "24674a04b63fb9e0ecce368c64af8715d0accfc3897aaa18d4359265113d3107"
+      },
+      "vulnerabilityScan": {
+        "status": "passed-with-tracked-unfixed-findings",
+        "scope": "exact published runtime; original raw and qualified reports retained separately; applicable counts",
+        "critical": 0,
+        "high": 0,
+        "secrets": 0,
+        "rawFindings": 60,
+        "remainingFindings": 48,
+        "remainingCves": [
+          "CVE-2024-56433",
+          "CVE-2026-102473",
+          "CVE-2026-102474",
+          "CVE-2026-105712",
+          "CVE-2026-107161",
+          "CVE-2026-107493",
+          "CVE-2026-121876",
+          "CVE-2026-18477",
+          "CVE-2026-18508",
+          "CVE-2026-40228",
+          "CVE-2026-48959",
+          "CVE-2026-48962",
+          "CVE-2026-67693",
+          "CVE-2026-76642",
+          "CVE-2026-78408",
+          "CVE-2026-78410",
+          "CVE-2026-88647",
+          "CVE-2026-88648",
+          "CVE-2026-95184",
+          "CVE-2026-95210",
+          "CVE-2026-9538"
+        ],
+        "raw": {
+          "url": "https://github.com/PastureStack/resource-scheduler/releases/download/v0.8.26/resource-scheduler-0.8.26-security.json",
+          "sha256": "6c6460c02890d769d5c5ca6725379f2743d5b65b39bd4043aa74f17b98439710"
+        },
+        "effective": {
+          "url": "https://github.com/PastureStack/resource-scheduler/releases/download/v0.8.26/resource-scheduler-0.8.26-security.effective.json",
+          "sha256": "8d4828310195a5f26999a04efc3e66f39fa352d08443271b4ac0c2814ce53120"
+        },
+        "evidence": "https://github.com/PastureStack/resource-scheduler/releases/tag/v0.8.26",
+        "applicableFixable": 0
+      },
+      "publicationVerification": {
+        "status": "verified",
+        "anonymousReadback": true,
+        "source": "anonymous OCI manifest/config producer and SHA256-checked runtime SBOM; raw/effective scan image identity bound to the published config"
+      }
+    },
+    {
+      "sourcePath": "package/Dockerfile",
+      "registryPage": "https://github.com/orgs/PastureStack/packages/container/package/ecr-credential-sync",
+      "licenseBoundary": "Apache-2.0 source and image; bundled runtime and vendored Go dependencies retain their upstream licenses and notices",
+      "platforms": [
+        "linux/amd64"
+      ],
+      "reference": "ghcr.io/pasturestack/ecr-credential-sync:v3.1.7",
+      "sourceRepository": "https://github.com/PastureStack/ecr-credential-sync",
+      "sourceCommit": "fcc191835024c69459eee5ba5e54120ddc5f5a97",
+      "manifestDigest": "sha256:4d1772b1687cb31c75bd5f98b3c0601ec7b586ab4cdc5d547778880578aa44c7",
+      "publicationStatus": "published",
+      "reviewedAt": "2026-11-29",
+      "sbom": {
+        "status": "published",
+        "url": "https://github.com/PastureStack/ecr-credential-sync/releases/download/v3.1.7/runtime.cdx.json",
+        "sha256": "8524c3ebc9f4e4b64a3dcf5150fa0fb10fddc44a6660a39a5797132bec7b1d9f"
+      },
+      "vulnerabilityScan": {
+        "status": "passed",
+        "scope": "exact published runtime; original raw and qualified reports retained separately; applicable counts",
+        "critical": 0,
+        "high": 0,
+        "secrets": 0,
+        "applicableFixable": 0,
+        "rawFindings": 0,
+        "remainingFindings": 0,
+        "remainingCves": [],
+        "raw": {
+          "url": "https://github.com/PastureStack/ecr-credential-sync/releases/download/v3.1.7/runtime-security.json",
+          "sha256": "5f2c43a04b3085fc88e0bc5734ef715bd8cb6766526e6061d957da1ca8f0b48c"
+        },
+        "effective": {
+          "url": "https://github.com/PastureStack/ecr-credential-sync/releases/download/v3.1.7/runtime-security.json",
+          "sha256": "5f2c43a04b3085fc88e0bc5734ef715bd8cb6766526e6061d957da1ca8f0b48c"
+        },
+        "evidence": "https://github.com/PastureStack/ecr-credential-sync/releases/tag/v3.1.7"
+      },
+      "publicationVerification": {
+        "status": "verified",
+        "anonymousReadback": true,
+        "source": "anonymous OCI manifest/config producer and SHA256-checked runtime SBOM; raw/effective scan image identity bound to the published config"
+      }
     }
   ]
 }
