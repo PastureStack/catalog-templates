@@ -8,7 +8,6 @@ separate from this publication contract.
 import json
 from pathlib import Path
 import re
-import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
 IMAGE = re.compile(r'^\s*image:\s*[\'\"]?(ghcr\.io/[^\s\'\"#]+)', re.M)
@@ -18,22 +17,24 @@ VOLUME_ROOT = '/var/lib/pasturestack/volumes'
 
 
 def storage_mount_errors(compose):
-    """Docker plugin Mountpoint is in the HOST namespace, not container-only."""
-    document = yaml.safe_load(compose)
-    services = document.get('services', {}) if isinstance(document, dict) else {}
-    errors = []
-    if not services:
-        return ['storage_services_missing']
-    for name, config in services.items():
-        matches = []
-        for binding in config.get('volumes', []):
-            if isinstance(binding, str):
-                parts = binding.split(':')
-                if len(parts) >= 2 and parts[1] == VOLUME_ROOT:
-                    matches.append(parts)
-        if len(matches) != 1 or matches[0] != [VOLUME_ROOT, VOLUME_ROOT, 'shared']:
-            errors.append(name + ':host_plugin_volume_root_mismatch')
-    return errors
+    """Require the explicit short-syntax mount used by these single-driver templates.
+
+    Native Catalog integration tests validate YAML/schema semantics. This narrow
+    release guard checks the literal host/plugin path contract and propagation;
+    it does not introduce a second Compose parser or accept alternate syntax.
+    """
+    matches = []
+    for line in compose.splitlines():
+        item = line.strip()
+        if not item.startswith('- '):
+            continue
+        binding = item[2:].split('#', 1)[0].strip().strip('\'\"')
+        parts = binding.split(':')
+        if len(parts) >= 2 and parts[1] == VOLUME_ROOT:
+            matches.append(parts)
+    if matches != [[VOLUME_ROOT, VOLUME_ROOT, 'shared']]:
+        return ['host_plugin_volume_root_mismatch']
+    return []
 
 
 def validate(root, goal, inventory):
