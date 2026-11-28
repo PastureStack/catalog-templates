@@ -172,17 +172,17 @@ def test_catalog_list():
     assert by_folder[('infra', 'amazon-ebs-storage')][
         'name'] == 'Amazon EBS Storage'
     assert by_folder[('infra', 'amazon-ebs-storage')][
-        'defaultVersion'] == 'v0.11.2'
+        'defaultVersion'] == 'v0.11.3'
     assert by_folder[('infra', 'amazon-ebs-storage')][
         'links']['defaultVersion'].endswith(
-        ':4')
+        ':5')
     assert by_folder[('infra', 'amazon-efs-storage')][
         'name'] == 'Amazon EFS Storage'
     assert by_folder[('infra', 'amazon-efs-storage')][
-        'defaultVersion'] == 'v0.11.2'
+        'defaultVersion'] == 'v0.11.3'
     assert by_folder[('infra', 'amazon-efs-storage')][
         'links']['defaultVersion'].endswith(
-        ':4')
+        ':5')
     assert by_folder[('infra', 'container-schedule')][
         'name'] == 'Container Schedule'
     assert by_folder[('infra', 'container-schedule')][
@@ -242,10 +242,10 @@ def test_catalog_list():
     assert by_folder[('infra', 'nfs-storage')][
         'name'] == 'NFS Storage'
     assert by_folder[('infra', 'nfs-storage')][
-        'defaultVersion'] == 'v0.11.2'
+        'defaultVersion'] == 'v0.11.3'
     assert by_folder[('infra', 'nfs-storage')][
         'links']['defaultVersion'].endswith(
-        ':4')
+        ':5')
     assert by_folder[('infra', 'secret-volume-driver')][
         'name'] == 'Secret Volume'
     assert by_folder[('infra', 'secret-volume-driver')][
@@ -455,7 +455,7 @@ def test_catalog_compose_shapes_are_runtime_compatible():
     assert "AWS_SESSION_TOKEN: '${AWS_SESSION_TOKEN}'" in ebs_docker
     assert "AWS_REGION: '${AWS_REGION}'" in ebs_docker
     assert (
-        '/var/lib/rancher/volumes:/var/lib/pasturestack/volumes:shared'
+        '/var/lib/pasturestack/volumes:/var/lib/pasturestack/volumes:shared'
         in ebs_docker)
     assert '@sha256:' not in ebs_docker
     assert '\namazon-ebs-storage-driver:\n  storage_driver:' in ebs_platform
@@ -485,7 +485,7 @@ def test_catalog_compose_shapes_are_runtime_compatible():
     assert "EFS_SUBNET_ID: '${EFS_SUBNET_ID}'" in efs_docker
     assert "EFS_SECURITY_GROUP_ID: '${EFS_SECURITY_GROUP_ID}'" in efs_docker
     assert (
-        '/var/lib/rancher/volumes:/var/lib/pasturestack/volumes:shared'
+        '/var/lib/pasturestack/volumes:/var/lib/pasturestack/volumes:shared'
         in efs_docker)
     assert '0.0.0.0/0' not in efs_docker
     assert '@sha256:' not in efs_docker
@@ -782,7 +782,8 @@ def test_catalog_compose_shapes_are_runtime_compatible():
     assert 'RANCHER_DEBUG' not in nfs_docker
     assert 'io.rancher.scheduler.global' in nfs_docker
     assert 'io.rancher.container.create_agent' in nfs_docker
-    assert '/var/lib/rancher/volumes:/var/lib/pasturestack/volumes:shared' in (
+    assert ('/var/lib/pasturestack/volumes:'
+            '/var/lib/pasturestack/volumes:shared') in (
         nfs_docker)
     assert 'minimum_rancher_version: v1.6.15-rc1' in nfs_platform
     assert 'default: retain' in nfs_platform

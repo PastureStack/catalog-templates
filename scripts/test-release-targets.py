@@ -57,6 +57,23 @@ class ReleaseTargets(unittest.TestCase):
         self.assertTrue(self.check(goal=goal))
         self.assertTrue(TARGETS.validate(self.root, {}, {'images': [self.record]}))
 
+    def test_storage_mountpoint_is_identical_in_host_and_plugin(self):
+        root = TARGETS.VOLUME_ROOT
+        def compose(binding):
+            return 'services:\n  storage:\n    volumes:\n    - ' + binding + '\n'
+        self.assertEqual(TARGETS.storage_mount_errors(compose(root + ':' + root + ':shared')), [])
+        for binding in ['/var/lib/rancher/volumes:' + root + ':shared',
+                        root + ':' + root + ':ro', root + ':' + root,
+                        root + ':/wrong:shared']:
+            with self.subTest(binding=binding):
+                self.assertTrue(TARGETS.storage_mount_errors(compose(binding)))
+
+    def test_storage_mount_contract_cannot_be_omitted_or_duplicated(self):
+        self.assertTrue(TARGETS.storage_mount_errors('services: {}'))
+        self.assertTrue(TARGETS.storage_mount_errors('services:\n  storage: {}'))
+        binding = TARGETS.VOLUME_ROOT + ':' + TARGETS.VOLUME_ROOT + ':shared'
+        self.assertTrue(TARGETS.storage_mount_errors('services:\n  storage:\n    volumes:\n    - ' + binding + '\n    - ' + binding))
+
 
 if __name__ == '__main__':
     unittest.main()

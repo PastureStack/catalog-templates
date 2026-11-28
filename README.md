@@ -8,9 +8,9 @@ PastureStack is an independent community effort to preserve, audit, and moderniz
 
 ## Project status
 
-Current infrastructure revisions use System Image Preloader `v0.3.4`,
-Metadata Healthcheck `v0.3.22`, Internal DNS `v0.17.16`, Resource Scheduler
-`v0.8.24` and IPsec `v0.14.44`. Previously published numeric revisions
+Current infrastructure revisions use System Image Preloader `v0.3.5`,
+Metadata Healthcheck `v0.3.23`, Internal DNS `v0.17.17`, Resource Scheduler
+`v0.8.26` and IPsec `v0.14.46`. Previously published numeric revisions
 remain available for rollback.
 
 The catalog exposes one Native project template and twenty-one
@@ -21,13 +21,13 @@ obsolete Rancher-era Kubernetes stack are not deployable entries.
 
 The hidden `container-crontab` compatibility entry additionally resolves an
 installed legacy revision 3 and upgrades it to the published Container Cron
-`v0.6.2` at revision 4. It preserves the existing service name and the
+`v0.6.3` at revision 5. It preserves the existing service name and the
 `metrics`/`debug` answers, and stops the old scheduler before starting its
 replacement. Normal Stack upgrade/finish/rollback actions retain the original
 Catalog namespace; no direct Stack identifier or database rewrite is required.
 Its original Rancher image is recorded separately as unassessed legacy rollback
 material, never a new-install default. See the
-[compatibility upgrade contract](infra-templates/container-crontab/4/README.md).
+[compatibility upgrade contract](infra-templates/container-crontab/5/README.md).
 The compatibility resolver and hidden-list contract require Catalog Service
 `v0.20.20` or later; CI verifies the published `v0.20.20` archive by SHA-256.
 
@@ -114,3 +114,5 @@ value when a translation is absent. The current twenty-two entries include Taiwa
 Traditional Chinese (`zh-tw`) labels. Runtime configuration keys, Compose
 fields, image names, and third-party content are not translated because doing
 so would break interoperability or alter upstream material.
+
+Storage template v0.11.3 (revision 5) keeps verified driver images v0.11.2 and fixes the shared host/plugin volume-root mapping. See [the mount contract](COMPATIBILITY.md#storage-mount-path-contract).

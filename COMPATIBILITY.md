@@ -119,3 +119,7 @@ Localized display metadata uses optional
 `io.pasturestack.catalog.description.<locale>` labels. These labels never
 replace the canonical English `name` and `description` fields, so older clients
 and unsupported locales retain deterministic fallback text.
+
+## Storage mount path contract
+
+Storage driver v0.11.2 returns `/var/lib/pasturestack/volumes/<driver>/<volume>` to Docker. Template revision 5 therefore binds `/var/lib/pasturestack/volumes` at the same absolute host and container path with shared mount propagation. An asymmetric host alias is invalid: Docker and garbage collection inspect host-namespace paths. Revisions 1–4 remain unchanged and selectable for history; versions 2–4 have the known asymmetric mapping and must not be used to validate new volume attachment. No legacy directory, remote NFS data or cloud disk is deleted or moved. Native rollback preserves the original configuration, including this known limitation; it is not evidence of healthy new-volume provisioning on an affected historical template. AWS integration remains separately scoped.

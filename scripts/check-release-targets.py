@@ -12,6 +12,29 @@ import re
 ROOT = Path(__file__).resolve().parents[1]
 IMAGE = re.compile(r'^\s*image:\s*[\'\"]?(ghcr\.io/[^\s\'\"#]+)', re.M)
 SHA = re.compile(r'[0-9a-f]{64}\Z')
+STORAGE = {'amazon-ebs-storage', 'amazon-efs-storage', 'nfs-storage'}
+VOLUME_ROOT = '/var/lib/pasturestack/volumes'
+
+
+def storage_mount_errors(compose):
+    """Require the explicit short-syntax mount used by these single-driver templates.
+
+    Native Catalog integration tests validate YAML/schema semantics. This narrow
+    release guard checks the literal host/plugin path contract and propagation;
+    it does not introduce a second Compose parser or accept alternate syntax.
+    """
+    matches = []
+    for line in compose.splitlines():
+        item = line.strip()
+        if not item.startswith('- '):
+            continue
+        binding = item[2:].split('#', 1)[0].strip().strip('\'\"')
+        parts = binding.split(':')
+        if len(parts) >= 2 and parts[1] == VOLUME_ROOT:
+            matches.append(parts)
+    if matches != [[VOLUME_ROOT, VOLUME_ROOT, 'shared']]:
+        return ['host_plugin_volume_root_mismatch']
+    return []
 
 
 def validate(root, goal, inventory):
@@ -34,7 +57,10 @@ def validate(root, goal, inventory):
         selected = directory / str(revision)
         images = set()
         for path in selected.glob('docker-compose.y*ml*'):
-            images.update(IMAGE.findall(path.read_text(encoding='utf-8')))
+            compose = path.read_text(encoding='utf-8')
+            images.update(IMAGE.findall(compose))
+            if name in STORAGE:
+                errors.extend(name + ':' + error for error in storage_mount_errors(compose))
         if not images or images != set(target.get('images', [])):
             errors.append(name + ':release_images_differ')
         secure = target.get('updatedImages', [])
