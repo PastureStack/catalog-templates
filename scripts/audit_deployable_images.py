@@ -58,8 +58,8 @@ NON_TAIWAN_TERMS = (
 )
 RETAINED_VERSION_LAYOUTS = {
     "container-crontab": ('3', '4', '5'),
-    "amazon-efs-storage": ('2', '3', '4'),
-    "amazon-ebs-storage": ('2', '3', '4'),
+    "amazon-efs-storage": ('2', '3', '4', '5'),
+    "amazon-ebs-storage": ('2', '3', '4', '5'),
     "container-schedule": ('2', '3', '4', '5'),
     "ecr-credential-sync": ('2', '3', '4', '5'),
     "healthcheck": ('0', '1', '2', '3', '4', '5', '6', '7', '8'),
@@ -68,7 +68,7 @@ RETAINED_VERSION_LAYOUTS = {
     "network-diagnostics": ('1', '2', '3', '4'),
     "network-policy-manager": ('1', '2', '3', '4', '5', '6'),
     "network-services": ('1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12', '13', '14', '15', '16', '17'),
-    "nfs-storage": ('1', '2', '3', '4'),
+    "nfs-storage": ('1', '2', '3', '4', '5'),
     "per-host-subnet-network": ('2', '3', '4', '5', '6', '7', '8', '9', '10'),
     "route53-dns-sync": ('2', '3', '4'),
     "resource-scheduler": ('1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11'),

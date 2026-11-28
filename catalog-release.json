@@ -3,7 +3,7 @@
   "templates": [
     {
       "template": "amazon-ebs-storage",
-      "revision": 4,
+      "revision": 5,
       "images": [
         "ghcr.io/pasturestack/ebs-storage-driver:v0.11.2"
       ],
@@ -13,7 +13,7 @@
     },
     {
       "template": "amazon-efs-storage",
-      "revision": 4,
+      "revision": 5,
       "images": [
         "ghcr.io/pasturestack/efs-storage-driver:v0.11.2"
       ],
@@ -109,7 +109,7 @@
     },
     {
       "template": "nfs-storage",
-      "revision": 4,
+      "revision": 5,
       "images": [
         "ghcr.io/pasturestack/nfs-storage-driver:v0.11.2"
       ],
