@@ -1099,7 +1099,6 @@ def test_catalog_compose_shapes_are_runtime_compatible():
     assert '.catalog:\n  name: PastureStack Native' in project_platform
 
 
-
 @pytest.mark.parametrize(
     'template,old_number,new_number,old_version,new_version,replacements', [
         (
@@ -1389,7 +1388,8 @@ def test_legacy_cron_version_alias_preserves_upgrade_identity():
         assert template['labels'][
             'io.pasturestack.catalog.compatibility-only'] == 'true'
         assert template['defaultTemplateVersionId'] == template_id + ':5'
-        for revision, display in (('3', 'v0.5.0'), ('4', 'v0.6.2'), ('5', 'v0.6.3')):
+        for revision, display in (
+                ('3', 'v0.5.0'), ('4', 'v0.6.2'), ('5', 'v0.6.3')):
             version_id = template_id + ':' + revision
             for route in ('templates', 'templateversions'):
                 version = _get_json(_catalog_url(
